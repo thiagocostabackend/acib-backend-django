@@ -46,3 +46,14 @@ acib-backend-django/
 ├── manage.py
 ├── requirements.txt
 └── README.md
+
+🚧 Status do Projeto
+
+🟡 Em desenvolvimento
+Projeto em fase inicial, com foco em aprendizado, organização e boas práticas.
+
+👤 Autor
+
+Thiago Mouzinho Araujo Costa
+Estudante de Análise e Desenvolvimento de Sistemas
+Backend Python | Django
